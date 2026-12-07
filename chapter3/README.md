@@ -12,4 +12,4 @@ ICL email address `jurtasun@ic.ac.uk`
 
 - Weights and biases. A layer of neurons as a matrix-vector multiplication.
 - Activation functions. Model decision thresholds: ReLU, sigmoid, softmax.
-- A neural network with TensorFlow and PyTorch.
+- The MLP: Neural Network examples with TensorFlow and PyTorch.
